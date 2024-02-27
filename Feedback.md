@@ -1,1 +1,0 @@
-Welcome to the feedback wiki for Kaapata.  
